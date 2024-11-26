@@ -44,18 +44,18 @@ _cd Puzzle-game-in-Java-Swing_
 _javac com/zetcode/*.java_  
 
 * Common Errors:  
-If you encounter Could not find or load main class, ensure you're in the correct directory and the package structure matches the source code.
+    If you encounter Could not find or load main class, ensure you're in the correct directory and the package structure matches the source code.
 
 **4. Run the Game**
 * After compiling, run the game using the following command:  
-_java com.zetcode.Puzzle_
+    _java com.zetcode.Puzzle_
 
 * Important Note:    
-Replace Puzzle with the actual main class name if it differs.
+    Replace Puzzle with the actual main class name if it differs.
 
 **5. Alternative: Using IDE**
 
 * Import the project into your preferred IDE:  
-    In IntelliJ IDEA, select File → Open and choose the project folder.
+    In IntelliJ IDEA, select File → Open and choose the project folder.  
     In Eclipse, use File → Import → Existing Projects into Workspace.  
 * Locate the main class (Puzzle.java or equivalent), and run it directly from the IDE.
