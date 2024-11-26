@@ -1,22 +1,61 @@
 **Running the GUI for Puzzle Game in Java Swing**
 
-This guide explains the steps to run the GUI for the Puzzle Game in Java Swing, including detailed instructions for setting up the project and resolving common issues.
+This guide explains the steps to run the GUI for the Puzzle Game in Java Swing, including detailed instructions for setting up the project and resolving common issues.  
+
 
 **Prerequisites**
 
 **1. Java Development Kit (JDK)**
 * Ensure JDK 8 or later is installed. You can download it from [Oracle](https://www.oracle.com/java/technologies/javase-downloads.html) or use OpenJDK.
-* Verify installation by running:
-    java -version
+* Verify installation by running:  
+      _java -version_
 
 **2. Git**
 * Make sure Git is installed for cloning the repository.
-* Verify installation by running:
-    git --version
+* Verify installation by running:  
+      _git --version_
 
-Text Editor/IDE
+**3. Text Editor/IDE**
+* Recommended: IntelliJ IDEA, Eclipse, or Visual Studio Code.
 
-Recommended: IntelliJ IDEA, Eclipse, or Visual Studio Code.
-Operating System
+**4. Operating System**
+* This project is compatible with Linux, Windows, or macOS.  
 
-This project is compatible with Linux, Windows, or macOS.
+
+***
+
+
+
+**Steps to Run the Puzzle Game**
+
+**1. Clone the Repository**
+* Open a terminal and run the following command to clone the repository:  
+git clone https://github.com/Demonf00/Puzzle-game-in-Java-Swing.git  
+    This will download the project files to your local machine.
+
+**2. Navigate to the Project Directory**
+
+_cd Puzzle-game-in-Java-Swing_
+
+
+**3. Compile the Source Code**
+* Navigate to the directory containing the source code (usually src/) and compile the Java files.  
+
+_javac com/zetcode/*.java_  
+
+* Common Errors:  
+If you encounter Could not find or load main class, ensure you're in the correct directory and the package structure matches the source code.
+
+**4. Run the Game**
+* After compiling, run the game using the following command:  
+_java com.zetcode.Puzzle_
+
+* Important Note:    
+Replace Puzzle with the actual main class name if it differs.
+
+**5. Alternative: Using IDE**
+
+* Import the project into your preferred IDE:  
+    In IntelliJ IDEA, select File → Open and choose the project folder.
+    In Eclipse, use File → Import → Existing Projects into Workspace.  
+* Locate the main class (Puzzle.java or equivalent), and run it directly from the IDE.
