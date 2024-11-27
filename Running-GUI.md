@@ -1,4 +1,4 @@
-**Running the GUI for Puzzle Game in Java Swing**
+**Running the GUI **
 
 This guide explains the steps to run the GUI for the Puzzle Game in Java Swing, including detailed instructions for setting up the project and resolving common issues.  
 
