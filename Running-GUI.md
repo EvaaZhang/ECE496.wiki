@@ -25,28 +25,28 @@ This guide explains the steps to run the GUI for the Puzzle Game in Java Swing, 
 ***
 
 **Steps to Run a Java GUI Application**  
-**Obtain the Source Code**  
-Download or clone the repository containing the Java GUI application source code.
-Example: Clone a repository using Git:
-git clone <repository_url>  
 
-**Navigate to the Source Directory**
+**1. Obtain the Source Code**  
+* Download or clone the repository containing the Java GUI application source code.
+* Example: Clone a repository using Git:  
+    git clone <repository_url>  
 
-Open a terminal or command prompt and navigate to the folder containing the .java files.
+**2. Navigate to the Source Directory**
+* Open a terminal or command prompt and navigate to the folder containing the .java files.
 cd path/to/project/src  
 
-**Compile the Java Files**
-Compile all the Java source files using the javac command.
-javac *.java
-For projects with a package structure:
-javac package_name/*.java  
+**3. Compile the Java Files**
+* Compile all the Java source files using the javac command.  
+    javac *.java
+* For projects with a package structure:
+    javac package_name/*.java  
 
-**Run the Application**  
-Identify the main class (the file containing the public static void main(String[] args) method).
-Run the application using the java command:
-java package_name.MainClassName
-If the application does not use a package, simply run:
-java MainClassName
+**4. Run the Application**   
+* Identify the main class (the file containing the public static void main(String[] args) method).  
+* Run the application using the java command:  
+    java package_name.MainClassName
+* If the application does not use a package, simply run:  
+    java MainClassName
 
 
 
