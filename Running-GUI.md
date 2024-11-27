@@ -38,14 +38,14 @@ cd path/to/project/src
 **3. Compile the Java Files**
 * Compile all the Java source files using the javac command.  
     javac *.java
-* For projects with a package structure:
+* For projects with a package structure:  
     javac package_name/*.java  
 
 **4. Run the Application**   
 * Identify the main class (the file containing the public static void main(String[] args) method).  
 * Run the application using the java command:  
     java package_name.MainClassName
-* If the application does not use a package, simply run:  
+* If the application does not use a package, simply run:    
     java MainClassName
 
 
